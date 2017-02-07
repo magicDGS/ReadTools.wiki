@@ -39,5 +39,6 @@ Please, if you find any problem add a new [Issue] or contact by email <daniel.go
 
 <Repository links>
 [Releases]: https://github.com/magicDGS/ReadTools/releases
+[Issue]: https://github.com/magicDGS/ReadTools/issues
 [README]: https://github.com/magicDGS/ReadTools/blob/dgs_update_readme/README.md
 [CHANGELOG]: https://github.com/magicDGS/ReadTools/blob/dgs_update_readme/CHANGELOG.md
