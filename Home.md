@@ -1,4 +1,4 @@
-# Standardizing Sources For Sequencing Data
+# _ReadTools_: Standardizing Sources For Sequencing Data
 
 _ReadTools_ provides a consistent and highly tested set of tools for processing any kind of source of sequencing data, focusing in raw reads (although it also include tools for mapped reads).
 
