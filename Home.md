@@ -6,6 +6,7 @@ Diverse formats were develop for store reads (see [Read sources]), but _ReadTool
 
 ---
 # Download
+
 Executable jar files for all and released versions could be found under [Releases]. For using unreleased versions, see the [README].
 Both released and unreleased changes are reported in the [CHANGELOG].
 
@@ -21,6 +22,13 @@ For a long description of each tool:
 For getting the packaged version:
 
 > `java -jar ReadTools.jar --version` or `java -jar ReadTools.jar -v`
+
+---
+
+## Bug reports
+
+Please, if you find any problem add a new [Issue] or contact by email <daniel.gomez.sanchez@hotmail.es>
+
 
 
 <References>
