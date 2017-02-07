@@ -4,6 +4,21 @@ _ReadTools_ provides a consistent and highly tested set of tools for processing 
 
 Diverse formats were develop for store reads (see [Read sources]), but _ReadTools_ opt for following the [SAM specs] to maintain a common data format to store both raw/mapped reads. Thus, _ReadTools_ also helps to standardize different sources for sequencing data.
 
+---
+
+# Main usage
+To obtain a list of implemented tools run the following command:
+
+> `java -jar ReadTools.jar`
+
+For a long description of each tool:
+
+> `java -jar ReadTools.jar <toolName> --help`
+
+For getting the packaged version:
+
+> `java -jar ReadTools.jar --version` or `java -jar ReadTools.jar -v`
+
 
 <References>
 [SAM specs]: http://samtools.github.io/hts-specs/
