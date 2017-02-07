@@ -1,5 +1,7 @@
 ## Towards a standard way of storing reads
-Diverse formats were develop to store both raw and mapped reads, but there is no consensus yet about which one is the best of them. When _ReadTools_ started to be developed, the most common way of storing reads was [FASTQ] for raw datasets and [SAM] for already mapped/processed data. The [SAM] format is well-defined and have a good support in the community ([SAM specs]), in contrast with the implementation dependent [FASTQ] format. In addition, several programs widely used in bioinformatics are moving to process unmapped reads in [SAM] formatting, such as [Picard Tools] or [bwa].
+Diverse formats were develop to store both raw and mapped reads, but there is no consensus yet about which one is the best of them. When _ReadTools_ started to be developed, the most common way of storing reads was [FASTQ] for raw datasets and [SAM] for already mapped/processed data.
+
+The [SAM] format is well-defined and have a good support in the community ([SAM specs]), in contrast with the implementation dependent [FASTQ] format. In addition, several programs widely used in bioinformatics are moving to process unmapped reads in [SAM] formatting, such as [Picard Tools] or [bwa]. _ReadTools_ use a consistent format based on the [SAM specs] for output reads, and handle other sources to standardize them.
 
 ## Supported formats
 The following formats are accepted in _ReadTools_ native tools:
