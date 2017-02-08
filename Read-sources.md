@@ -11,6 +11,7 @@ The following formats are accepted in _ReadTools_ native tools:
 
 ## Work in progress
 The following formats are not accepted yet, but there are plans for support them in the future:
+* [Distmap]: `TODO: describe format`
 * [PacBio HDF5]: `TODO: describe format`
 * [SRA]: `TODO: describe format` 
 
@@ -21,6 +22,7 @@ The following formats are not accepted yet, but there are plans for support them
 [FASTQ]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2847217/
 [SAM]: https://academic.oup.com/bioinformatics/article-lookup/doi/10.1093/bioinformatics/btp352
 [CRAM]: http://www.ebi.ac.uk/ena/software/cram-toolkit
+[Distmap]: http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0072614
 [PacBio HDF5]: http://files.pacb.com/software/instrument/2.0.0/bas.h5%20Reference%20Guide.pdf
 [SRA]: https://www.ncbi.nlm.nih.gov/books/NBK242622/
 
