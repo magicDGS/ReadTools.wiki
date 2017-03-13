@@ -17,6 +17,8 @@ The barcode file format of _ReadTools_ follows the same format as the [ExtractIl
 
 #### WARNING: all the barcodes present in the multiplexed file should be included in the barcode colum
 
+`TODO: example file`
+
 <References>
 [Picard]: https://broadinstitute.github.io/picard/
 [ExtractIlluminaBarcodes]: https://broadinstitute.github.io/picard/command-line-overview.html#ExtractIlluminaBarcodes
