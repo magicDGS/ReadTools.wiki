@@ -26,6 +26,7 @@ The following trimmers and filters could be applied in the trimming pipeline:
 | `--no-trim-quality`    | `--disableTrimmer MottQualityTrimmer`                      | |
 | `--min-length`         | `--minReadLength`                                          | |
 | `--no-5p-trim`         | `--disable5pTrim`                                          | |
+| `quality-threshold`    | `--mottQualityThreshold`                                   | |
 | `--discard-internal-N` | `--readFilter AmbiguousBaseReadFilter --ambigFilterFrac 0` | This option is behaving slightly different. [PoPoolation] applies this filter before trimming the quality and `TrimReads` apply it afterwards |
 
 
