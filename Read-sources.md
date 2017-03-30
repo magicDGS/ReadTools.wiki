@@ -16,9 +16,9 @@ The following formats are not accepted yet, but there are plans for support them
 * [SRA]: `TODO: describe format` 
 
 
+
 [SAM specs]: http://samtools.github.io/hts-specs/
 
-<Formats references>
 [FASTQ]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2847217/
 [SAM]: https://academic.oup.com/bioinformatics/article-lookup/doi/10.1093/bioinformatics/btp352
 [CRAM]: http://www.ebi.ac.uk/ena/software/cram-toolkit
@@ -26,6 +26,5 @@ The following formats are not accepted yet, but there are plans for support them
 [PacBio HDF5]: http://files.pacb.com/software/instrument/2.0.0/bas.h5%20Reference%20Guide.pdf
 [SRA]: https://www.ncbi.nlm.nih.gov/books/NBK242622/
 
-<Tool references>
 [Picard Tools]: https://broadinstitute.github.io/picard/
 [bwa]: http://bio-bwa.sourceforge.net/
