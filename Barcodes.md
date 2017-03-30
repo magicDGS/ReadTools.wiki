@@ -19,6 +19,6 @@ The barcode file format of _ReadTools_ follows the same format as the [ExtractIl
 
 `TODO: example file`
 
-<References>
+
 [Picard]: https://broadinstitute.github.io/picard/
 [ExtractIlluminaBarcodes]: https://broadinstitute.github.io/picard/command-line-overview.html#ExtractIlluminaBarcodes
