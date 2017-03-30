@@ -30,6 +30,6 @@ The following trimmers and filters could be applied in the trimming pipeline:
 | `--discard-internal-N` | `--readFilter AmbiguousBaseReadFilter --ambigFilterFrac 0` | This option is behaving slightly different. [PoPoolation] applies this filter before trimming the quality and `TrimReads` apply it afterwards |
 
 
-<references>
+
 [PoPoolation]: http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0015925
 [trim-fastq.pl]: https://sourceforge.net/p/popoolation/code/HEAD/tree/trunk/basic-pipeline/trim-fastq.pl
