@@ -9,10 +9,8 @@ The following formats are accepted in _ReadTools_ native tools:
 * [SAM]/BAM: `TODO: describe format`
 * [CRAM]: `TODO: describe format`
 
-## Work in progress
-The following formats are not accepted yet, but there are plans for support them in the future:
-* [PacBio HDF5]: `TODO: describe format`
-* [SRA]: `TODO: describe format` 
+---
+_There are plans to support other formats: see [[Future Support]] for more information. Please, request support for new formats at our [issue tracker]._
 
 
 
@@ -21,8 +19,7 @@ The following formats are not accepted yet, but there are plans for support them
 [FASTQ]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2847217/
 [SAM]: https://academic.oup.com/bioinformatics/article-lookup/doi/10.1093/bioinformatics/btp352
 [CRAM]: http://www.ebi.ac.uk/ena/software/cram-toolkit
-[PacBio HDF5]: http://files.pacb.com/software/instrument/2.0.0/bas.h5%20Reference%20Guide.pdf
-[SRA]: https://www.ncbi.nlm.nih.gov/books/NBK242622/
 
 [Picard Tools]: https://broadinstitute.github.io/picard/
 [bwa]: http://bio-bwa.sourceforge.net/
+[issue tracker]: https://github.com/magicDGS/ReadTools/issues
