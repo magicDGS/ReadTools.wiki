@@ -15,10 +15,23 @@ The barcode file format of _ReadTools_ follows the same format as the [ExtractIl
 #### Optional
 - **library_name**: the name for the library, which will appear in the `LB` Read Group field. 
 
+#### Example file
+
+```
+sample_name	library_name	barcode_sequence	barcode_sequence_2
+sample1 lib1	ATTACTCG	ATAGAGGC
+sample2	lib2	TCCGGAGA	CCTATCCT
+sample3	lib3	CGCTCATT	GGCTCTGA
+sample4	lib4	GAGATTCC	AGGCGAAG
+sample5	lib5	ATTCAGAA	TAATCTTA
+sample6	lib1	GAATTCGT	CAGGACGT
+sample7	lib2	CTGAAGCT	GTACTGAC
+sample8	lib3	TAATGCGC	TATAGCCT
+sample9	lib4	CGGCTATG	ATAGAGGC
+sample1	lib5	TCCGCGAA	CCTATCCT
+```
+
 #### WARNING: all the barcodes present in the multiplexed file should be included in the barcode colum
-
-`TODO: example file`
-
 
 [Picard]: https://broadinstitute.github.io/picard/
 [ExtractIlluminaBarcodes]: https://broadinstitute.github.io/picard/command-line-overview.html#ExtractIlluminaBarcodes
