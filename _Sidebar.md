@@ -13,3 +13,6 @@
 ## Integration with other tools
 * [[Distmap|Distmap Integration]]
 * [[PoPoolation (trimming) |PoPoolation Integration]]
+
+## Advance features
+* [[Read Tools Java Properties]]
