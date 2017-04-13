@@ -15,4 +15,4 @@
 * [[PoPoolation (trimming) |PoPoolation Integration]]
 
 ## Advance features
-* [[Read Tools Java Properties]]
+* [[ReadTools Java Properties]]
