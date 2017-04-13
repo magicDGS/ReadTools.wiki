@@ -1,3 +1,4 @@
+# _ReadTools_: Standardizing Sources For Sequencing Data
 _ReadTools_ provides a consistent and highly tested set of tools for processing any kind of source of sequencing data, focusing in raw reads (although it also include tools for mapped reads).
 
 Diverse formats were develop for store reads (see [[Read sources]]), but _ReadTools_ opt for following the [SAM specs] to maintain a common data format to store both raw/mapped reads. Thus, _ReadTools_ also helps to standardize different sources for sequencing data.
