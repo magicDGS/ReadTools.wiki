@@ -1,4 +1,4 @@
-# [[Home|ReadTools: Standardizing Sources For Sequencing Data]]
+# [[Home]]
 
 ## [[Read Sources]]
 * [[Input formats|Read Sources]]
