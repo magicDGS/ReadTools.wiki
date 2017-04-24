@@ -1,4 +1,6 @@
-## Optional Arguments:
+All the tools included in the toolkit contains the following optional and advance arguments:
+
+### Optional Arguments:
 
 | Argument name(s) | Type | Default value(s) | Summary |
 | :--------------- | :--: | :--------------: | :----- |
@@ -11,7 +13,7 @@
 | --verbosity,-verbosity | LogLevel | INFO | Control verbosity of logging |
 | --version | Boolean | false | display the version number for this tool |
 
-## Advanced Arguments:
+### Advanced Arguments:
 
 | Argument name(s) | Type | Default value(s) | Summary |
 | :--------------- | :--: | :--------------: | :----- |
