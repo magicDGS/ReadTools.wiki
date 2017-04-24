@@ -1,4 +1,4 @@
-# Distmap description
+# Description
 [Distmap (Pandey & Schlötterer 2013)](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0072614) is a wrapper around different mappers for distributed computation using Hadoop. The input for this tool is a modified FASTQ format which is writen in HDFS to save space and to distribute easily pair-end reads. It is a tab-delimited format with
 the following fields:
 
