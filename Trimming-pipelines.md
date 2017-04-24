@@ -9,8 +9,9 @@ This order is important, because some trimmers would not apply in some situation
 
 The following trimmers and filters could be applied in the trimming pipeline:
 
-* Trimmers
-  - `MottQualityTrimmer`: `TODO: description`
+* Trimmers. For detailed information of each trimmer, please go to [[Trimmer description]].
+
+  - `MottQualityTrimmer`: Computes trim points for quality drop under a certain threshold using the Mott algorithm.
   - `TODO: description of all trimmers`
 
 * Filters
