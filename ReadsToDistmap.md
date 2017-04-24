@@ -12,7 +12,7 @@ Only tool-specific arguments are shown here. Please, check the [[Common argument
 
 | Argument name(s) | Type | Summary |
 | :--------------- | :--: |  :----- |
-|--input,-I | String | BAM/SAM/CRAM/FASTQ source of reads. |
+| --input,-I | String | BAM/SAM/CRAM/FASTQ source of reads. |
 | --output,-O | String | Output in Distmap format. Expected to be in an HDFS file system. |
 
 
