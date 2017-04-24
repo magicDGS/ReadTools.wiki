@@ -3,7 +3,7 @@
 Common optional and advance arguments for ReadTools.
 
 1. [[Common arguments | Common-arguments#Common-arguments]]
-2. [[Shared arguments | Common-arguments#Shared arguments ]]
+2. [[Shared arguments | Common-arguments#shared-arguments ]]
 
 ---
 
