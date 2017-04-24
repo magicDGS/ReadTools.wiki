@@ -10,10 +10,10 @@ This order is important, because some trimmers would not apply in some situation
 The following trimmers and filters could be applied in the trimming pipeline:
 
 * Trimmers. For detailed information of each trimmer, please go to [[Trimmer description]].
-
-  - `MottQualityTrimmer`: Computes trim points for quality drop under a certain threshold using the Mott algorithm.
-  - `TODO: description of all trimmers`
+  - [[CutReadTrimmer | Trimmer-description#cutreadtrimmer]]: Trimmer for crop some bases in one or both sides of the read.
+  - [[MottQualityTrimmer | Trimmer-description#mottqualitytrimmer]]: Computes trim points for quality drop under a certain threshold using the Mott algorithm.
+  - [[TrailingNtrimmer | Trimmer-description#trailingntrimmer]]: Trim trailing Ns on the read sequence.
 
 * Filters
-  - `TODO: point to GATK documentation once they include it`
+  - `TODO: point to GATK4 documentation once they include it`
   - `TODO: make a list with description`
