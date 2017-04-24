@@ -1,4 +1,15 @@
-All the tools included in the toolkit contains the following optional and advance arguments:
+# Index
+
+Common optional and advance arguments for ReadTools.
+
+1. [[Common arguments | Common-arguments#Common-arguments]]
+2. [[Shared arguments | Common-arguments#Shared arguments ]]
+
+---
+
+# Common arguments
+
+This arguments are shared for all the tools.
 
 ### Optional Arguments:
 
@@ -18,3 +29,25 @@ All the tools included in the toolkit contains the following optional and advanc
 | Argument name(s) | Type | Default value(s) | Summary |
 | :--------------- | :--: | :--------------: | :----- |
 | --showHidden,-showHidden | Boolean | false | display hidden arguments |
+
+---
+
+# Shared arguments
+
+This arguments are shared for general tools.
+
+### Optional Arguments:
+
+| Argument name(s) | Type | Default value(s) | Summary |
+| :--------------- | :--: | :--------------: | :----- |
+| --input2,-I2 | String  | null | BAM/SAM/CRAM/FASTQ the second source of reads (if pair-end). |
+| --interleavedInput,-interleaved | Boolean | false | Interleaved input. |
+| --readValidationStringency,-VS | ValidationStringency | SILENT | Validation stringency for all SAM/BAM/CRAM files read by this program. The default stringency value SILENT can improve performance when processing a BAM file in which variable-length data (read, qualities, tags) do not otherwise need to be decoded. |
+| --reference,-R | File | null | Reference sequence file. Required for CRAM input. |
+|--secondsBetweenProgressUpdates,-secondsBetweenProgressUpdates | Double | 10.0 | Output traversal statistics every time this many seconds elapse. |
+
+### Advanced Arguments:
+
+| Argument name(s) | Type | Default value(s) | Summary |
+| :--------------- | :--: | :--------------: | :----- |
+| --forceEncoding,-forceEncoding | FastqQualityFormat | null | Force original quality encoding of the input files. |
