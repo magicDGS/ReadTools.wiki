@@ -1,4 +1,4 @@
-`TrimReads` applies a trimming/filtering pipeline that can be highly customized by the user. The tool includes default trimmers/filters, but they could be disabled or other ones included. The order of the pipeline is the following:
+[TrimReads] applies a trimming/filtering pipeline that can be highly customized by the user. The tool includes default trimmers/filters, but they could be disabled or other ones included. The order of the pipeline is the following:
 
 1. Default trimmers
 2. User-specified trimmers
