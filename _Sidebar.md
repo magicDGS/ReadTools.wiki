@@ -14,5 +14,8 @@
 * [[Distmap|Distmap Integration]]
 * [[PoPoolation (trimming) |PoPoolation Integration]]
 
+## [[FAQ|Frequently Asked Questions]]
+* [[Common failures|Frequently Asked Questions#common-failures]]
+
 ## Advance features
 * [[ReadTools Java Properties]]
