@@ -7,6 +7,7 @@
 
 ## [[Tools]]
 * [[Diagnostics and Quality Control Tools|Tools#diagnostics-and-quality-control-tools]]
+* [[Distmap integration|Tools#distmap-integration]]
 * [[Reads conversion|Tools#reads-conversion]]
 * [[Reads manipulation|Tools#reads-manipulation]]
 
