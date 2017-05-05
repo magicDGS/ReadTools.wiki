@@ -5,11 +5,15 @@ Tools for Diagnostics and Quality Control
   Detects the quality encoding format for all kind of sources for ReadTools.
 
 ---
-# Reads conversion
-Tools for converting any supported read source (SAM/BAM/CRAM/FASTQ)
+# Distmap integration
+Tools for integration with the DistMap (Pandey & Schlötterer 2013).
 
 * ### [[ReadsToDistmap]]
   Converts any kind of ReadTools source to Distmap format.
+
+---
+# Reads conversion
+Tools for converting any supported read source (SAM/BAM/CRAM/FASTQ)
 
 * ### [[ReadsToFastq]]
   Converts any kind of ReadTools source to FASTQ format.
