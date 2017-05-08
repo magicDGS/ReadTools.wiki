@@ -1,6 +1,6 @@
-Some advance parameters could be tweak using Java properties. This properties could be set in the command line by running the jar file as following: `java -Dreadtools.${property_name}=${property_value} -jar ReadTools.jar ${your_arguments}`
+Some advanced parameters could be tweaked using Java properties. This properties could be set in the command line by running the jar file as following: `java -Dreadtools.${property_name}=${property_value} -jar ReadTools.jar ${your_arguments}`
 
-## WARNING: We discourage the use of this properties unless you have to for some reason
+## WARNING: We discourage the use of this properties unless it is necessary for some reason.
 
 | Property name             | Default  | Description |
 | :------------------------------------ | :----------: | :---------- |
