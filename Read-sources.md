@@ -5,9 +5,9 @@ The [SAM] format is well-defined and have a good support in the community ([SAM 
 
 ## Supported formats
 The following formats are accepted in _ReadTools_ native tools:
-* [FASTQ]: `TODO: describe format`
-* [SAM]/BAM: `TODO: describe format`
-* [CRAM]: `TODO: describe format`
+* [FASTQ]
+* [SAM]/BAM
+* [CRAM]
 
 ---
 _There are plans to support other formats: see [[Future Support]] for more information. Please, request support for new formats at our [issue tracker]._
