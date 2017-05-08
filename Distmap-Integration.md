@@ -13,8 +13,8 @@ the following fields:
 There are several limitations in the current implementation (24/04/2017) of this software:
 
 * _Distmap_ is only able to upload FASTQ files, and only split files for pair-end data. _ReadTools_ provides a framework to upload any kind of format, which it is used to allow SAM/BAM/CRAM files upload.
-* _Distmap_ loses barcode information from SAM/BAM/CRAM files. As any other FASTQ-based file format, the information in the SAM tags is removed if it is not contained in the read name. _ReadTools_ discourage the storage of information in the read name and proposes an standard SAM format for barcode information, and thus any kind of compatible read sources is handled accordingly when converting to the FASTQ-like Distmap format.
-* _Distmap_ converts and writes the input into the local filesystem, and then the file is transfer to HDFS. This two-step behavior slow down the processing by parsing two files and use twice the amount of disk space (in the local filesystem and HDFS). _ReadTools_ change this into a one-step processing, by reading the local file and convert it internally and allowing to write down the output directly into HDFS.
+* _Distmap_ loses barcode information from SAM/BAM/CRAM files. As any other FASTQ-based file format, the information in the SAM tags is removed if it is not contained in the read name. _ReadTools_ discourages the storage of information in the read name and proposes an standard SAM format for barcode information, and thus any kind of compatible read sources is handled accordingly when converting to the FASTQ-like Distmap format.
+* _Distmap_ converts and writes the input into the local filesystem, and then the file is transferred to HDFS. This two-step behavior slows down the processing by parsing two files and uses twice the amount of disk space (in the local filesystem and HDFS). _ReadTools_ changes this into a one-step processing, by reading the local file and convert it internally allowing to write down the output directly into HDFS.
 
 # Distmap-related tools
 
