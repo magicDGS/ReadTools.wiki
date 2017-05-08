@@ -5,7 +5,8 @@ Diverse formats were developed for storing reads (see [[Read sources]]), but _Re
 
 ## Download
 
-Executable jar files for all and released versions could be found under [Releases]. For using unreleased versions, see the [README].
+Executable jar files for all released versions can be found under [Releases]. For using unreleased versions, see the [README].
+
 Both released and unreleased changes are reported in the [CHANGELOG].
 
 ## Main usage
