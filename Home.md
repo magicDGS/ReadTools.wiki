@@ -5,6 +5,7 @@ Welcome to the developmental guide for _ReadTools_. If you are looking for the u
 This Wiki contains the following developer information:
 
 * [[Versioning]]
+* [[Testing]]
 * [[Guidelines]]
 * [Javadoc](http://magicdgs.github.io/ReadTools/javadoc)
 
